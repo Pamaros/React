@@ -1,0 +1,57 @@
+$color--white-transparent: rgba(255, 255, 255, 0.21);
+$color--grey-light: rgb(200, 200, 200);
+$color--grey-medium: rgb(160, 160, 160);
+$color--grey-dark: rgb(42, 42, 42);
+
+$color--turquoise: rgb(11 181 224);
+
+$color--white-transparent: rgba(255, 255, 255, 0.21);
+$color--black-transparent: rgba(0, 0, 0, 0.21);
+
+$light-theme: (
+  bg: #ffffff,
+  text: $color--grey-dark,
+  primary: $color--turquoise,
+  card-bg: $color--black-transparent,
+);
+
+$dark-theme: (
+  bg: $color--grey-dark,
+  text: $color--grey-light,
+  primary: $color--turquoise,
+  card-bg: $color--white-transparent,
+);
+
+@mixin theme($theme) {
+  .nav-bar {
+    background-color: map-get($theme, card-bg);
+  }
+
+  body {
+    background-color: map-get($theme, bg);
+    color: map-get($theme, text);
+  }
+
+  .movie-card {
+    background-color: map-get($theme, card-bg);
+  }
+
+  button {
+    background-color: map-get($theme, primary);
+    color: map-get($theme, text);
+  }
+
+  .rating-numeric {
+    background-color: map-get($theme, text);
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  span,
+  p {
+    color: map-get($theme, text);
+  }
+}

@@ -1,0 +1,362 @@
+h1 {
+  font-size: 3.5rem;
+}
+
+h2 {
+  font-size: 3.157rem;
+}
+
+h3 {
+  font-size: 2.369rem;
+}
+
+h4 {
+  font-size: 1.777rem;
+}
+
+h5 {
+  font-size: 1.333rem;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+p,
+span,
+a {
+  font-weight: 400;
+  line-height: 1.3;
+  color: white;
+  text-decoration: none;
+}
+
+html .nav-bar {
+  background-color: rgba(0, 0, 0, 0.21);
+}
+html body {
+  background-color: #ffffff;
+  color: rgb(42, 42, 42);
+}
+html .movie-card {
+  background-color: rgba(0, 0, 0, 0.21);
+}
+html button {
+  background-color: rgb(11, 181, 224);
+  color: rgb(42, 42, 42);
+}
+html .rating-numeric {
+  background-color: rgb(42, 42, 42);
+}
+html h1,
+html h2,
+html h3,
+html h4,
+html h5,
+html span,
+html p {
+  color: rgb(42, 42, 42);
+}
+
+html.dark .nav-bar {
+  background-color: rgba(255, 255, 255, 0.21);
+}
+html.dark body {
+  background-color: rgb(42, 42, 42);
+  color: rgb(200, 200, 200);
+}
+html.dark .movie-card {
+  background-color: rgba(255, 255, 255, 0.21);
+}
+html.dark button {
+  background-color: rgb(11, 181, 224);
+  color: rgb(200, 200, 200);
+}
+html.dark .rating-numeric {
+  background-color: rgb(200, 200, 200);
+}
+html.dark h1,
+html.dark h2,
+html.dark h3,
+html.dark h4,
+html.dark h5,
+html.dark span,
+html.dark p {
+  color: rgb(200, 200, 200);
+}
+
+.rating-stars--mask {
+  background-color: yellow;
+  width: 100px;
+  height: 25px;
+  -webkit-mask-image: url("../assets/icons/star-svgrepo-com5.svg");
+          mask-image: url("../assets/icons/star-svgrepo-com5.svg");
+  -webkit-mask-repeat: no-repeat;
+          mask-repeat: no-repeat;
+  -webkit-mask-position: center;
+          mask-position: center;
+  -webkit-mask-size: contain;
+          mask-size: contain;
+}
+.rating-stars--bar {
+  top: 0;
+  left: 0;
+  height: 100%;
+  background-color: rgb(94, 255, 0);
+}
+
+.rating-numeric--star {
+  -webkit-mask-image: url("../assets/icons/star-svgrepo-com.svg");
+          mask-image: url("../assets/icons/star-svgrepo-com.svg");
+  -webkit-mask-repeat: no-repeat;
+          mask-repeat: no-repeat;
+  -webkit-mask-position: center;
+          mask-position: center;
+  -webkit-mask-size: contain;
+          mask-size: contain;
+  height: 25px;
+  width: 25px;
+  background-color: white;
+}
+.rating-numeric--value {
+  margin-left: 10px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color-scheme: light dark;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.page-wrapper {
+  margin: 0 auto 0 auto;
+}
+.page-wrapper--100 {
+  width: calc(100vw - 50px);
+}
+.page-wrapper--90 {
+  width: calc(90vw - 50px);
+}
+
+.flex-column {
+  display: flex;
+  flex-direction: column;
+}
+.flex-column--center {
+  align-items: center;
+}
+
+.flex-row {
+  display: flex;
+  align-items: center;
+}
+
+.grid {
+  display: grid;
+  gap: 20px;
+  width: 100%;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+}
+
+.horizontal-scroll {
+  display: flex;
+  gap: 1rem;
+  padding: 1rem;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scroll-behavior: smooth;
+  width: 100%;
+  max-width: 100vw; /* fits parent */
+  scrollbar-width: none; /* Firefox */
+}
+.horizontal-scroll::-webkit-scrollbar {
+  display: none; /* Chrome, Safari */
+}
+
+.nav-bar {
+  z-index: 3;
+  width: 100%;
+  height: 84px;
+  -webkit-backdrop-filter: blur(8px);
+          backdrop-filter: blur(8px);
+  position: fixed;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.363);
+  top: 0;
+}
+.nav-bar--center-btns-ctn {
+  margin: 0 auto 0 auto;
+}
+.nav-bar--button {
+  min-width: 125px;
+  height: 40px;
+  color: white;
+  border-radius: 100px;
+  margin: 10px;
+}
+.nav-bar--button--dark {
+  width: 40px;
+  min-width: unset;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.nav-bar--logo {
+  height: 40px;
+  width: auto;
+  margin-left: 20px;
+}
+
+.popular-movies {
+  margin-top: 84px;
+}
+
+.rating-stars {
+  position: relative;
+  display: inline-block;
+  font-size: 24px;
+  line-height: 1;
+}
+
+.stars {
+  top: 0;
+  left: 0;
+}
+
+.related-movies--poster {
+  height: 300px;
+  width: auto;
+}
+
+.movie-card {
+  width: 200px;
+  height: 400px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+}
+.movie-card--poster {
+  width: 95%;
+  height: auto;
+  margin-top: 5px;
+}
+.movie-card--title, .movie-card--year {
+  width: 95%;
+  margin-top: 5px;
+  text-align: center;
+}
+
+.actor-info,
+.crew-member-info {
+  margin-right: 20px;
+  flex: 0 0 160px;
+  text-align: center;
+}
+.actor-info--picture,
+.crew-member-info--picture {
+  width: 100%;
+  height: 160px;
+  -o-object-fit: cover;
+     object-fit: cover;
+  border-radius: 50%;
+}
+.actor-info--picture--grey,
+.crew-member-info--picture--grey {
+  background-color: grey;
+}
+
+.backdrop {
+  width: 100%;
+  height: 700px;
+  padding: 0;
+  position: relative;
+  top: 84px;
+  overflow: hidden;
+  color: white;
+  margin-bottom: 84px;
+}
+.backdrop--image {
+  -o-object-fit: cover;
+     object-fit: cover;
+  width: 100%;
+  height: 100%;
+  -webkit-mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.58), rgba(0, 0, 0, 0));
+          mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.58), rgba(0, 0, 0, 0));
+}
+.backdrop--picture-info-ctn {
+  position: absolute;
+  gap: 20px;
+  align-items: start;
+  bottom: 80px;
+  left: 80px;
+}
+.backdrop--info-ctn {
+  gap: 20px;
+  align-items: baseline;
+}
+.backdrop--title {
+  margin: 0;
+}
+.backdrop--details-ctn {
+  justify-content: space-between;
+  gap: 30px;
+}
+.backdrop--poster {
+  width: 300px;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.5);
+}
+.backdrop--genres-ctn {
+  display: flex;
+  gap: 20px;
+}
+.backdrop--genre-tag {
+  background-color: rgba(220, 220, 220, 0.175);
+  height: 30px;
+  border-radius: 15px;
+  padding: 2px 15px 0 15px;
+}
+
+.movie-overview {
+  text-align: justify;
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+}
+
+button {
+  border-radius: 100px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  cursor: pointer;
+  transition: border-color 0.25s;
+}
+
+button:hover {
+  border-color: #646cff;
+}
+
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}/*# sourceMappingURL=main.css.map */
