@@ -1,9 +1,9 @@
 import { useEffect, useState } from "react";
-import MoviesLayout from "./MoviesLayout";
+import MediaLayout from "./MediaLayout";
 
 const API_KEY = import.meta.env.VITE_TMDB_ACCESS_TOKEN;
 
-function RenderMoviesLists({
+function RenderMediaLists({
   apiLink,
   isTv,
   isHorizontalScroll,
@@ -13,12 +13,12 @@ function RenderMoviesLists({
   yearPath,
   ratingPath,
 }) {
-  const [moviesList, setMoviesList] = useState([]);
+  const [mediaList, setMediaList] = useState([]);
 
-  //const tvOrMovie = isMovie ? "movie" : "tv";
+  
 
   useEffect(() => {
-    const fetchMovies = async () => {
+    const fetchMedia = async () => {
       try {
         const res = await fetch(`${apiLink}?api_key=${API_KEY}`);
 
@@ -27,19 +27,19 @@ function RenderMoviesLists({
         }
 
         const data = await res.json();
-        setMoviesList(data.results || []);
+        setMediaList(data.results || []);
         console.log(`Fetched ${apiLink} :`, data.results);
       } catch (err) {
         console.error(`Failed to fetch ${apiLink} :`, err);
       }
     };
 
-    fetchMovies();
+    fetchMedia();
   }, []);
 
   return (
-    <MoviesLayout
-      moviesList={moviesList}
+    <MediaLayout
+      moviesList={mediaList}
       isTv={isTv}
       idField={idPath}
       posterField={posterPath}
@@ -47,8 +47,8 @@ function RenderMoviesLists({
       yearField={yearPath}
       ratingField={ratingPath}
       isHorizontalScroll={isHorizontalScroll}
-    ></MoviesLayout>
+    ></MediaLayout>
   );
 }
 
-export default RenderMoviesLists;
+export default RenderMediaLists;

@@ -168,6 +168,7 @@ body {
 }
 
 .grid {
+  margin-top: 84px;
   display: grid;
   gap: 20px;
   width: 100%;

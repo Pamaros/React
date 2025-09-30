@@ -102,6 +102,7 @@ body {
 }
 
 .grid {
+  margin-top: $nav-bar-height;
   display: grid;
   gap: 20px;
   width: 100%;

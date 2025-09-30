@@ -1,4 +1,4 @@
-//import FiveStars from '../icons/star-svgrepo-com5.svg';
+
 
 function RatingStars({ rating }) {
   const roudedRating = Math.round(rating);

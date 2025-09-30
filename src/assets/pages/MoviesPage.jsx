@@ -1,10 +1,11 @@
-import RenderMoviesLists from "../Components/RenderMoviesLists";
+import RenderMediaLists from "../Components/RenderMediaLists";
 
-function TvsPage() {
+function MoviesPage() {
   return (
     <>
-      <RenderMoviesLists
+      <RenderMediaLists
         apiLink="https://api.themoviedb.org/3/movie/popular"
+        isTv={false}
         isHorizontalScroll={false}
         idPath="id"
         posterPath="poster_path"
@@ -12,9 +13,10 @@ function TvsPage() {
         yearPath="release_date"
         ratingPath="vote_average"
       />
-
-      <RenderMoviesLists
+      <h2>Now Playing</h2>
+      <RenderMediaLists
         apiLink="https://api.themoviedb.org/3/movie/now_playing"
+        isTv={false}
         isHorizontalScroll={true}
         idPath="id"
         posterPath="poster_path"
@@ -22,9 +24,10 @@ function TvsPage() {
         yearPath="release_date"
         ratingPath="vote_average"
       />
-
-      <RenderMoviesLists
+      <h2>Top Rated</h2>
+      <RenderMediaLists
         apiLink="https://api.themoviedb.org/3/movie/top_rated"
+        isTv={false}
         isHorizontalScroll={true}
         idPath="id"
         posterPath="poster_path"
@@ -32,9 +35,10 @@ function TvsPage() {
         yearPath="release_date"
         ratingPath="vote_average"
       />
-
-      <RenderMoviesLists
+      <h2>Upcoming</h2>
+      <RenderMediaLists
         apiLink="https://api.themoviedb.org/3/movie/upcoming"
+        isTv={false}
         isHorizontalScroll={true}
         idPath="id"
         posterPath="poster_path"
@@ -46,4 +50,4 @@ function TvsPage() {
   );
 }
 
-export default TvsPage;
+export default MoviesPage;

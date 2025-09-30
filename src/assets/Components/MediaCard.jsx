@@ -1,8 +1,8 @@
 import { Link } from "react-router";
 import RatingStars from "./RatingStars";
 
-function MovieCard({ id, isTv, poster, title, year, rating }) {
-  //const movieOrTv = isMovie? "movie" : "tv"
+function MediaCard({ id, isTv, poster, title, year, rating }) {
+  
 
   const movieOrTv = isTv? "tv" : "movie";
 
@@ -24,6 +24,6 @@ function MovieCard({ id, isTv, poster, title, year, rating }) {
   );
 }
 
-export default MovieCard;
+export default MediaCard;
 
-// src={`https://image.tmdb.org/${movieOrTv}/p/w500${poster}`}
+

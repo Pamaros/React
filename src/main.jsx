@@ -3,15 +3,15 @@ import { createRoot } from "react-dom/client";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 
 import Homepage from "./assets/pages/Homepage.jsx";
-import MoviePage from "./assets/pages/MoviePage.jsx";
+import MoviePage from "./assets/pages/MediaPage.jsx";
 import "./styles/main.css";
 import App from "./App.jsx";
 import NavBar from "./assets/Components/NavBar.jsx";
 import TvsPage from "./assets/pages/TvsPage.jsx";
 import MoviesPage from "./assets/pages/MoviesPage.jsx";
 
-import MediaPage from "./assets/pages/MoviePage.jsx";
-import TvPage from "./assets/pages/TvPage.jsx";
+import MediaPage from "./assets/pages/MediaPage.jsx";
+
 
 createRoot(document.getElementById("root")).render(
   <StrictMode>
@@ -23,8 +23,8 @@ createRoot(document.getElementById("root")).render(
         <Route path="/movies" element={<MoviesPage />} />
         <Route path="/tv" element={<TvsPage />} />
 
-        <Route path="/movie/:id" element={<MoviePage />} />
-        <Route path="/tv/:id" element={<TvPage />} />
+        <Route path="/movie/:id" element={<MediaPage />} />
+        <Route path="/tv/:id" element={<MediaPage />} />
       </Routes>
     </BrowserRouter>
   </StrictMode>

@@ -1,7 +1,7 @@
 import Button from "./Button";
 import logoTmdb from "../icons/29c6fee-blue_short.svg";
 import ButtonDarkMode from "./ButtonDarkMode";
-import SearchBar from "./SearchBar";
+
 
 function NavBar() {
   return (

@@ -1,6 +1,6 @@
-import MovieCard from "./MovieCard";
+import MediaCard from "./MediaCard";
 
-function MoviesLayout({
+function MediaLayout({
   moviesList,
   isTv,
   idField,
@@ -9,20 +9,18 @@ function MoviesLayout({
   yearField,
   ratingField,
   isHorizontalScroll,
-  
 }) {
   return (
     <div className={isHorizontalScroll ? "horizontal-scroll" : "grid"}>
       {moviesList.map((movie) => {
         return (
-          <MovieCard
+          <MediaCard
             id={movie[idField]}
             isTv={isTv}
             poster={movie[posterField]}
             title={movie[titleField]}
             year={movie[yearField]}
             rating={movie[ratingField]}
-           
           />
         );
       })}
@@ -30,4 +28,4 @@ function MoviesLayout({
   );
 }
 
-export default MoviesLayout;
+export default MediaLayout;

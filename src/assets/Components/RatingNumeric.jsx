@@ -1,4 +1,4 @@
-import Star from "../icons/star-svgrepo-com.svg";
+
 
 function RatingNumeric({ rating }) {
   const roundedRating = Math.round(rating * 10) / 10;
